@@ -1,0 +1,79 @@
+{
+  "entities": {
+    "Book": {
+      "title": "Book",
+      "description": "A book in the user's library shelf",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$"
+        },
+        "title": {
+          "type": "string",
+          "maxLength": 200,
+          "minLength": 1
+        },
+        "author": {
+          "type": "string",
+          "maxLength": 150,
+          "minLength": 1
+        },
+        "category": {
+          "type": "string",
+          "maxLength": 50
+        },
+        "coverUrl": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "status": {
+          "type": "string",
+          "enum": ["reading", "want_to_read", "completed"]
+        },
+        "progress": {
+          "type": "number"
+        },
+        "currentPage": {
+          "type": "number"
+        },
+        "totalPages": {
+          "type": "number"
+        },
+        "rating": {
+          "type": "number"
+        },
+        "review": {
+          "type": "string",
+          "maxLength": 2000
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 5000
+        },
+        "ownerId": {
+          "type": "string",
+          "maxLength": 128
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "required": ["id", "title", "author", "status", "ownerId"]
+    }
+  },
+  "firestore": {
+    "/books/{bookId}": {
+      "schema": {
+        "$ref": "Book"
+      },
+      "description": "User's book shelf records"
+    }
+  }
+}

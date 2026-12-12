@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --background: #fef7ff;
+    --on-background: #2e1a28;
+    --surface: #fef7ff;
+    --on-surface: #2e1a28;
+    --surface-variant: #f2e8f2;
+    --on-surface-variant: #604868;
+    --surface-container-lowest: #ffffff;
+    --surface-container-low: #fbf2fb;
+    --surface-container: #f8eef8;
+    --surface-container-high: #f2e8f2;
+    --surface-container-highest: #ece2ec;
+    --primary: #e040a0;
+    --on-primary: #ffffff;
+    --primary-container: #f080c0;
+    --on-primary-container: #2e1a28;
+    --primary-fixed: #ffd6ee;
+    --primary-fixed-dim: #f0a0cc;
+    --on-primary-fixed: #3d0028;
+    --on-primary-fixed-variant: #a02070;
+    --secondary: #7c52aa;
+    --on-secondary: #ffffff;
+    --secondary-container: #eedcff;
+    --on-secondary-container: #2e2040;
+    --secondary-fixed: #eedcff;
+    --secondary-fixed-dim: #c8a8e8;
+    --on-secondary-fixed: #1a1030;
+    --on-secondary-fixed-variant: #4a3068;
+    --tertiary: #0096cc;
+    --on-tertiary: #ffffff;
+    --tertiary-container: #40c0ee;
+    --on-tertiary-container: #00334d;
+    --tertiary-fixed: #c8eaff;
+    --tertiary-fixed-dim: #80d0f0;
+    --on-tertiary-fixed: #001a33;
+    --on-tertiary-fixed-variant: #005580;
+    --outline: #907898;
+    --outline-variant: #dcc8e0;
+    --error: #e53e3e;
+    --error-container: #ffe8e8;
+    --on-error: #ffffff;
+    --on-error-container: #9b1c1c;
+  }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background-color: var(--background);
+    color: var(--on-background);
+    min-height: max(884px, 100dvh);
+  }
+}
+
+.candy-shadow {
+  box-shadow: 0 4px 20px rgba(224, 64, 160, 0.15);
+}
+.candy-shadow-purple {
+  box-shadow: 0 4px 20px rgba(124, 82, 170, 0.15);
+}
+.candy-shadow-blue {
+  box-shadow: 0 4px 20px rgba(0, 150, 204, 0.15);
+}
+
+/* Custom scrollbar hiding */
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

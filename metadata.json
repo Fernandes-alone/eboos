@@ -1,0 +1,6 @@
+{
+  "name": "BookTracker Estante",
+  "description": "A delightful, candy-styled personal book tracker and reading shelf application with real-time Firestore persistence and interactive reading progress.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
